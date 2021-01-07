@@ -41,4 +41,4 @@ android {
 (...)
 ```
 
-Note that it is possible to _exclude_ the license files altogether, and while this doesn't sound like a bad idea on itself, this practice violates most open source rights in that most licenses dictate that all distributions of the software are required to contain an unaltered copy of said license.
+Note that it is possible to _exclude_ the license files altogether, and while this doesn't sound like a bad idea on itself, this practice violates most open source licenses in that most of them dictate that all distributions of the software are required to contain an unaltered copy of said license.
